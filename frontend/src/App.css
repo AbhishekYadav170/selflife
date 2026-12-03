@@ -421,15 +421,11 @@ textarea {
 .field textarea,
 .field input {
   width: 100%;
-
   border: 1px solid #d7dce2;
   border-radius: 9px;
-
   background: #fff;
   color: #111;
-
   outline: none;
-
   transition:
     border-color 0.2s ease,
     box-shadow 0.2s ease;
