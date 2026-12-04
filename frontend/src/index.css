@@ -50,7 +50,7 @@ input {
 .auth-error {
   padding: 12px 14px;
   margin-bottom: 20px;
-  border-radius: 8px;
+  border-radius: 10px;
   background: #fee2e2;
   color: #dc2626;
   font-size: 14px;
